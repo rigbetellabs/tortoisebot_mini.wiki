@@ -17,7 +17,7 @@
 ## Assemble the plates
 - Remove the brown covering
 
-<img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/00%20-%20plate-peal.jpg" width="600"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/01-%20after%20peal%20Top%20plate.jpg" width="600"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/00%20-%20plate-peal.jpg" width="500"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/01-%20after%20peal%20Top%20plate.jpg" width="500"/>
 
 # Motor Clamp Assembly
 
