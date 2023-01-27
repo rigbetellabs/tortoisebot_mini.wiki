@@ -4,7 +4,7 @@
 
 # [Assemble the plates](https://github.com/rigbetellabs/tortoisebot_mini/wiki#assemble-the-plates-1)
 
-# [Motor Clamp Assembly](https://www.notion.so/TTB-Mini-Assembly-9154018217594f1c8c330abac69e2b9b)
+# [Motor Clamp Assembly](https://github.com/rigbetellabs/tortoisebot_mini/wiki#motor-clamp-assembly-1)
 
 # [Assemble the Spacers](https://www.notion.so/TTB-Mini-Assembly-9154018217594f1c8c330abac69e2b9b)
 
@@ -22,3 +22,5 @@
 # Motor Clamp Assembly
 
 - Assemble both the motors with the respective motor clamps and fix them on the base plates as shown below
+
+<img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/02%20-%20Motor%20clamp%20-%2000%20.jpg" width="400"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/03%20-%20Motor%20Clamp%20-%2001%20.jpg" width="400"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/05%20-%20Both%20Motor%20Assembly%2001.jpg" width="400"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/06%20-%20Both%20motor%20assembly%20-02.jpg" width="400"/>
