@@ -10,7 +10,7 @@
 
 # [Battery](https://github.com/rigbetellabs/tortoisebot_mini/wiki/#battery-1)
 
-# [Motor Connections](https://www.notion.so/TTB-Mini-Assembly-9154018217594f1c8c330abac69e2b9b)
+# [Motor Connections](https://github.com/rigbetellabs/tortoisebot_mini/wiki/#motor-connections-1)
 
 # [Final Assembly](https://www.notion.so/TTB-Mini-Assembly-9154018217594f1c8c330abac69e2b9b)
 
@@ -37,3 +37,15 @@
     - The charging slot must be used for charging the battery with the provided adapter
     - The Male jack must be connected to the main board for power supply with its respective provided female jack
 <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/10%20-%20battery%20-%2001.jpg" width="400"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/11%20-%20battery%20annotate.png" width="400"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/12%20-%20battery%20-%2002.jpg" width="400"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/13%20-%20battery.png" width="400"/>
+
+# Motor Connections
+
+Motor connections should be made in the following way 
+
+- Left Motor Top wire to A +
+- Left Motor Bottom wire to A -
+- Right Motor Top to B +
+- Right Motor Bottom to B -
+<img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/14%20-%20wire%20-01.png" width="300"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/15%20-%20wiring%2002%20.jpg" width="300"/>.  <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/16%20-%20wiring%20annotate.png" width="300"/>
+
+
