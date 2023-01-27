@@ -46,6 +46,7 @@ Motor connections should be made in the following way
 - Left Motor Bottom wire to A -
 - Right Motor Top to B +
 - Right Motor Bottom to B -
+
 <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/14%20-%20wire%20-01.png" width="300"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/15%20-%20wiring%2002%20.jpg" width="300"/>.  <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/16%20-%20wiring%20annotate.png" width="300"/>
 
 
