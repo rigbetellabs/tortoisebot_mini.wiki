@@ -8,7 +8,7 @@
 
 # [Assemble the Spacers](https://github.com/rigbetellabs/tortoisebot_mini/wiki/#assemble-the-spacers-1)
 
-# [Battery](https://www.notion.so/TTB-Mini-Assembly-9154018217594f1c8c330abac69e2b9b)
+# [Battery](https://github.com/rigbetellabs/tortoisebot_mini/wiki/#battery-1)
 
 # [Motor Connections](https://www.notion.so/TTB-Mini-Assembly-9154018217594f1c8c330abac69e2b9b)
 
@@ -30,3 +30,10 @@
 - Assemble the spacers in the provided and annotated slots
 <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/08%20spacers.png" height="400"/>
 <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/07%20-%20spacer%20-%2004.jpg" width=250"/>. . <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/09%20-%20spacer%20-%2005.jpg" width="250"/>.
+
+# Battery
+
+- Following is the battery and its respective slots
+    - The charging slot must be used for charging the battery with the provided adapter
+    - The Male jack must be connected to the main board for power supply with its respective provided female jack
+<img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/10%20-%20battery%20-%2001.jpg" width="400"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/11%20-%20battery%20annotate.png" width="400"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/12%20-%20battery%20-%2002.jpg" width="400"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/13%20-%20battery.png" width="400"/>
