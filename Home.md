@@ -12,7 +12,7 @@
 
 # [Motor Connections](https://github.com/rigbetellabs/tortoisebot_mini/wiki/#motor-connections-1)
 
-# [Final Assembly](https://www.notion.so/TTB-Mini-Assembly-9154018217594f1c8c330abac69e2b9b)
+# [Final Assembly](https://github.com/rigbetellabs/tortoisebot_mini/wiki/#final-assembly-1)
 
 # Assemble the plates
 - Remove the brown covering
@@ -49,4 +49,10 @@ Motor connections should be made in the following way
 
 <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/14%20-%20wire%20-01.png" width="250"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/15%20-%20wiring%2002%20.jpg" width="250"/>.  <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/16%20-%20wiring%20annotate.png" width="250"/>
 
+# Final Assembly
+
+- Here is the final assembled robot
+- Use the switch to turn on the robot and that’s it!
+
+<img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/21%20.jpg" width="400"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/22.jpg" width="400"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/23%20-%20switch.jpg" width="400"/>. <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/24%20-%20final%20run%20with%20led%20.jpg" width="400"/>
 
