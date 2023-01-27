@@ -28,5 +28,5 @@
 # Assemble the Spacers
 
 - Assemble the spacers in the provided and annotated slots
-<img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/08%20spacers.png" height="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/08%20spacers.png" width="400"/>
 <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/07%20-%20spacer%20-%2004.jpg" width="250"/>. . <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/09%20-%20spacer%20-%2005.jpg" width="250"/>.
