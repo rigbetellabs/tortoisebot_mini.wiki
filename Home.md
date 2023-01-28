@@ -1,4 +1,4 @@
-> # **_Welcome to the tortoisebot_mini wiki!_**
+# **_Welcome to the tortoisebot_mini wiki!_**
 
 # Assemble the plates
 - Remove the brown covering
