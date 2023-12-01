@@ -3,14 +3,14 @@
 # Assemble the plates
 - Remove the brown covering
 
-<img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/00%20-%20plate-peal.jpg" width="400"/>.
+<img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/00%20-%20plate-peal.jpg" width="400"/>
 
 # Assemble the PCB
 - Stick the double sided tape onto the underside of the PCB as shown in the image.
 - Mount the PCB onto the plate.
 
-<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/fda54da6-7614-4347-9be2-708f4483d127.jpg" width="400"/>.
-<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/8ea8f333-155f-4463-b3bc-5be0b4e6b904.jpg" width="400"/>.
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/fda54da6-7614-4347-9be2-708f4483d127.jpg" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/8ea8f333-155f-4463-b3bc-5be0b4e6b904.jpg" width="400"/>
 
 
 # Motor Clamp Assembly
@@ -38,10 +38,10 @@
     - The charging slot must be used for charging the battery with the provided adapter
     - The Male jack must be connected to the main board for power supply with its respective provided female jack
     
-.<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/a630298f-24fd-4490-91cf-8d91f7864238.jpg" width="400"/>
-.<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/c22ef4ad-23ba-480d-b123-70278de9d69c.jpg" width="400"/>
-.<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/b6a56165-0ff0-411f-8bec-4979810a6285.png" width="400"/>
-.<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/72891630-0580-4c36-9f73-253552445731.png" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/a630298f-24fd-4490-91cf-8d91f7864238.jpg" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/c22ef4ad-23ba-480d-b123-70278de9d69c.jpg" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/b6a56165-0ff0-411f-8bec-4979810a6285.png" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/72891630-0580-4c36-9f73-253552445731.png" width="400"/>
 
 
 # Motor Connections
@@ -53,11 +53,11 @@ Motor connections should be made in the following way
 - Right Motor Top to B +
 - Right Motor Bottom to B -
 
-.<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/57b2c31c-179c-470e-8e2b-a4da60e81df4.jpg" width="400"/> 
-.<img src
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/57b2c31c-179c-470e-8e2b-a4da60e81df4.jpg" width="400"/> 
+<img src
 ="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/7d790cb5-5a8f-4e0d-8d71-b23f91e0d67f.jpg" width="400"/>  
-.<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/c36e0d64-bf1e-4e95-9ce8-28e5c9e14428.jpg" width="400"/>
-.<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/2742307c-1ffa-4b47-b7b9-0337757b2593.png" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/c36e0d64-bf1e-4e95-9ce8-28e5c9e14428.jpg" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/2742307c-1ffa-4b47-b7b9-0337757b2593.png" width="400"/>
 
 
 # Final Assembly
@@ -68,7 +68,7 @@ Motor connections should be made in the following way
 - Here is the final assembled robot
 - Use the switch to turn on the robot and that’s it!
 
-.<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/ac80de53-2fe9-4219-a369-c1ab25559858.jpg" width="400"/>
-.<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/3472b7d4-b2ae-4d75-9e68-aa3d9aed7815.jpg" width="400"/>
-.<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/80fa3579-df84-4c03-88a0-5926f5fe4d1c.jpg" width="400"/>
-.<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/579c4b1a-ecaf-4f20-b298-2284594e9ecd.jpg" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/ac80de53-2fe9-4219-a369-c1ab25559858.jpg" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/3472b7d4-b2ae-4d75-9e68-aa3d9aed7815.jpg" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/80fa3579-df84-4c03-88a0-5926f5fe4d1c.jpg" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/579c4b1a-ecaf-4f20-b298-2284594e9ecd.jpg" width="400"/>
