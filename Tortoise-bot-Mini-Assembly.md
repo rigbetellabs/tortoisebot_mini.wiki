@@ -53,11 +53,11 @@ Motor connections should be made in the following way
 - Right Motor Top to B +
 - Right Motor Bottom to B -
 
-<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/57b2c31c-179c-470e-8e2b-a4da60e81df4.jpg" width="400"/> 
-<img src
-="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/7d790cb5-5a8f-4e0d-8d71-b23f91e0d67f.jpg" width="400"/>  
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/46d38ad5-a30b-4099-89c7-328d26d0eece.jpg" length="400"/>
+
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/c36e0d64-bf1e-4e95-9ce8-28e5c9e14428.jpg" width="400"/>
-<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/2742307c-1ffa-4b47-b7b9-0337757b2593.png" width="400"/>
+
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/76617da6-166d-452f-97db-935ac2da4fcc.jpg" length="400"/>
 
 
 # Final Assembly
@@ -69,6 +69,7 @@ Motor connections should be made in the following way
 - Use the switch to turn on the robot and that’s it!
 
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/ac80de53-2fe9-4219-a369-c1ab25559858.jpg" width="400"/>
-<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/3472b7d4-b2ae-4d75-9e68-aa3d9aed7815.jpg" width="400"/>
+
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/80fa3579-df84-4c03-88a0-5926f5fe4d1c.jpg" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/3472b7d4-b2ae-4d75-9e68-aa3d9aed7815.jpg" width="400"/>
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/579c4b1a-ecaf-4f20-b298-2284594e9ecd.jpg" width="400"/>
