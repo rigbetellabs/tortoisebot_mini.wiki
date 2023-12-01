@@ -6,7 +6,7 @@
 <img src="https://github.com/rigbetellabs/tortoisebot_mini_docs/blob/main/TTB/00%20-%20plate-peal.jpg" width="400"/>.
 
 # Assemble the PCB
-- Stick the double sided tape onto the body as shown in the image.
+- Stick the double sided tape onto the underside of the PCB as shown in the image.
 - Mount the PCB onto the plate.
 
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/fda54da6-7614-4347-9be2-708f4483d127.jpg" width="400"/>.
@@ -33,17 +33,15 @@
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/0967b40c-82b9-49cf-ae11-5dc29f60f75b.jpg" width="400"/>
 
 # Battery
-
+- Stick the double sided tape onto the underside of the PCB as shown in the image.
 - Following is the battery and its respective slots
     - The charging slot must be used for charging the battery with the provided adapter
     - The Male jack must be connected to the main board for power supply with its respective provided female jack
-
-
-
+    
+.<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/a630298f-24fd-4490-91cf-8d91f7864238.jpg" width="400"/>
 .<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/c22ef4ad-23ba-480d-b123-70278de9d69c.jpg" width="400"/>
 .<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/b6a56165-0ff0-411f-8bec-4979810a6285.png" width="400"/>
 .<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/72891630-0580-4c36-9f73-253552445731.png" width="400"/>
-
 
 
 # Motor Connections
