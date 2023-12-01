@@ -55,7 +55,7 @@ Motor connections should be made in the following way
 
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/46d38ad5-a30b-4099-89c7-328d26d0eece.jpg" length="400"/>
 
-<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/c36e0d64-bf1e-4e95-9ce8-28e5c9e14428.jpg" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/c36e0d64-bf1e-4e95-9ce8-28e5c9e14428.jpg" width="380"/>
 
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/76617da6-166d-452f-97db-935ac2da4fcc.jpg" length="400"/>
 
