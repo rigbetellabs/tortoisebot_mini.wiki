@@ -16,6 +16,12 @@
 # Motor Clamp Assembly
 
 - Assemble both the motors with the respective motor clamps and fix them on the base plates as shown below
+- For Motor clamp assembly, we will need 
+   - 2 X BO motor
+   - 2 X Motor clamp
+   - 4 X M3 25mm Bolts
+   - 4 X M3 10mm Bolts
+   - 8 X M3 Nuts     
 
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/150b5174-d677-4b74-a709-0342f85540ea.jpg" width="400"/>
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/89daadea-f1c3-400d-9dca-42ce2eecdd9f.jpg" width="400"/>
@@ -26,6 +32,12 @@
 # Assemble the Spacers and Castor wheel
 - First, assemble the castors in the provided and annotated slots
 - Then, assemble the spacers in the provided and annotated slots
+- For Motor clamp assembly, we will need 
+   - 6 X M3 10mm Bolts
+   - 6 X M3 Nuts  
+   - 1 X Castor wheel
+   - 4 X 35mm Spacer
+
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/88ace306-35b9-401b-a940-0ec9e5b80047.jpg" width="400"/>
 
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/52f33794-235d-416c-9f83-1f4d51cd6cfc.jpg" width="400"/>
@@ -62,6 +74,9 @@ Motor connections should be made in the following way
 # Final Assembly
 
 - Assemble the top plate using the plate
+- For Top plate Assembly, we will need 
+   - 4 X M3 10mm Bolts
+
 - Assemble wheels onto the body
 - Connect the power cord to
 - Here is the final assembled robot
