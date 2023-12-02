@@ -65,9 +65,8 @@ Motor connections should be made in the following way
 - Left Motor Bottom wire to A -
 - Right Motor Top to B +
 - Right Motor Bottom to B -
-
-<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/46d38ad5-a30b-4099-89c7-328d26d0eece.jpg" length="400"/>
-<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/76617da6-166d-452f-97db-935ac2da4fcc.jpg" length="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/4d8426b9-77b0-44ad-9917-4cd8a6f66a64jpg" length="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/c344645e-15d0-496e-afe4-ffa5a35a18cbjpg" length="400"/>
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/c36e0d64-bf1e-4e95-9ce8-28e5c9e14428.jpg" width="340"/>
 
 
@@ -81,6 +80,7 @@ Motor connections should be made in the following way
 - Connect the power cord to
 - Here is the final assembled robot
 - Use the switch to turn on the robot and that’s it!
+
 
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/ac80de53-2fe9-4219-a369-c1ab25559858.jpg" width="400"/>
 
