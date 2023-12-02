@@ -26,6 +26,7 @@
 # Assemble the Spacers and Castor wheel
 - First, assemble the castors in the provided and annotated slots
 - Then, assemble the spacers in the provided and annotated slots
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/88ace306-35b9-401b-a940-0ec9e5b80047.jpg" width="400"/>
 
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/52f33794-235d-416c-9f83-1f4d51cd6cfc.jpg" width="400"/>
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/b05bf152-d842-484b-bb20-fd4974b947b3.jpg" width="400"/>
@@ -38,7 +39,7 @@
     - The charging slot must be used for charging the battery with the provided adapter
     - The Male jack must be connected to the main board for power supply with its respective provided female jack
     
-<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/a630298f-24fd-4490-91cf-8d91f7864238.jpg" width="400"/>
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/7a483730-58cf-448c-a933-64fec6a07ee2.jpg" width="400"/>
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/c22ef4ad-23ba-480d-b123-70278de9d69c.jpg" width="400"/>
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/b6a56165-0ff0-411f-8bec-4979810a6285.png" width="400"/>
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/72891630-0580-4c36-9f73-253552445731.png" width="400"/>
