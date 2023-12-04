@@ -65,7 +65,8 @@ Motor connections should be made in the following way
 - Left Motor Bottom wire to A -
 - Right Motor Top to B +
 - Right Motor Bottom to B -
-<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/4d8426b9-77b0-44ad-9917-4cd8a6f66a64.jpg" length="400"/>
+
+<img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/5f033538-b1a3-4a34-a31d-da2746ff7704.jpg" width="760"/>
 <img src="https://github.com/rigbetellabs/tortoisebot_mini/assets/134829678/19f2b498-00fe-40bf-966c-1c10abeee985.jpg" width="760"/>
 
 # Final Assembly
